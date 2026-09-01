@@ -83,12 +83,3 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,threejs,git,github,vscode" />
 </p>
-
----
-
-**GitHub Activity**
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=deekondavarun48&show_icons=true&theme=default&hide_border=false" height="150" alt="GitHub Overview" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deekondavarun48&layout=compact&theme=default&hide_border=false" height="150" alt="Top Languages" />
-</div>
