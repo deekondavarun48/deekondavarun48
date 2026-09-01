@@ -15,7 +15,7 @@
 <!-- Rounded Curved Badge Buttons -->
 <p align="center">
   <a href="https://www.linkedin.com/in/varun-laxmi-narasimha-deekonda-1b6537278" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>&nbsp;&nbsp;
-  <a href="https://deekondavarun48.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="28"/></a>&nbsp;&nbsp;
+  <a href="https://deekondavarun48.github.io/portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="28"/></a>&nbsp;&nbsp;
   <a href="mailto:deekondavarun48@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>&nbsp;&nbsp;
   <a href="https://github.com/deekondavarun48"><img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white" height="28"/></a>
 </p>
@@ -33,7 +33,7 @@
       </a>
       <br/><br/>
       <p align="left">
-        <b>Computer Science Graduate & Entry-Level Software Engineer</b> specializing in <b>Python & Machine Learning Development</b>. Strong foundations in core computer science, exploratory data analysis, predictive modeling, and applied <b>Generative AI workflows</b>.
+        <b>Computer Science Graduate & Entry-Level Software Engineer</b> specializing in <b>Python, Machine Learning, and Computer Vision Pipelines</b>. Strong foundations in full-stack architecture (Django/Flask), predictive modeling, and applied <b>Generative AI workflows</b>.
       </p>
     </td>
   </tr>
@@ -46,42 +46,44 @@
 **About Me**
 
 * **Education:** Computer Science Graduate with core fundamentals in algorithms, data structures, and software engineering.
-* **Core Focus:** Python development, exploratory data analysis (EDA), and machine learning pipelines.
-* **Generative AI:** Applying prompt workflows and exploratory modeling to streamline development.
-* **Practices:** Writing clean code, modular functions, and documented Jupyter Notebooks.
-* **Career Objective:** Actively seeking an Entry-Level Software Engineer, Associate Python Developer, or Junior AI/ML Engineer role.
+* **Core Focus:** Python development, exploratory data analysis (EDA), predictive ML modeling, and computer vision systems.
+* **Frameworks & Full-Stack:** Developing structured web applications with Django and Flask connected to SQL databases.
+* **Generative AI:** Applying prompt engineering workflows and modern developer tools to streamline software architecture and testing.
+* **Career Objective:** Actively seeking Entry-Level Software Engineer, Associate Python Developer, or Junior AI/ML Engineer roles.
+
+---
+
+**Featured Engineering Projects**
+
+| Project | Tech Stack | Overview | Links |
+| :--- | :--- | :--- | :---: |
+| **Fraud Detection in Banking System** | `Python` `Flask` `Scikit-Learn` `XGBoost` `SQLite3` | Machine learning web platform that evaluates banking transactions in real time to classify and prevent financial fraud. | [Live Demo](https://fraud-detection-in-banking-system.onrender.com) \| [Source Code](https://github.com/deekondavarun48/fraud-detection-in-banking-system) |
+| **Criminal Identification & Tracking** | `Django` `DeepFace` `OpenCV` `TensorFlow` `SQLite` | Computer vision surveillance pipeline for facial verification against criminal databases with multi-role access portals. | [Source Code](https://github.com/deekondavarun48/face-detection-criminal-identification-system) |
+| **Interactive 3D Portfolio** | `Three.js` `WebGL` `Lenis` `JavaScript` `HTML5/CSS3` | High-performance personal portfolio featuring real-time 3D graphics, inertia scrolling, and custom magnetic cursor interactions. | [Live Site](https://deekondavarun48.github.io/portfolio/) \| [Source Code](https://github.com/deekondavarun48/portfolio) |
+| **Loan Approval Prediction** | `Python` `Scikit-Learn` `Pandas` `Jupyter` | End-to-end binary classification model evaluating credit history and applicant attributes to forecast loan eligibility. | [Source Code](https://github.com/deekondavarun48/loan_approval) |
 
 ---
 
 **Skills & Tools**
 
-**Programming Languages**
+**Programming Languages & Backend Frameworks**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=py,django,flask,cpp,c" />
 </p>
 
-**Data Science & Machine Learning**
+**Data Science, Machine Learning & Computer Vision**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=sklearn" />
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,opencv" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="38"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="38"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="38"/>
+  <img src="https://img.shields.io/badge/XGBoost-EB3C00?style=for-the-badge&logoColor=white" height="38"/>
   <img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge&logo=openai&logoColor=white" height="38"/>
 </p>
 
-**Developer Tools & Version Control**
+**Frontend, Developer Tools & Deployment**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,threejs,git,github,vscode" />
 </p>
-
----
-
-**Featured Repositories**
-
-| Repository | Tech Stack | Overview | Link |
-| :--- | :--- | :--- | :---: |
-| **loan_approval** | `Python` `Scikit-Learn` `Pandas` | End-to-end classification workflow evaluating applicant attributes to predict loan approvals. | [View Code](https://github.com/deekondavarun48/loan_approval) |
-| **Generative-Ai** | `Python` `Jupyter Notebook` | Practical implementations and experiments in generative AI workflows. | [View Code](https://github.com/deekondavarun48/Generative-Ai) |
 
 ---
 
