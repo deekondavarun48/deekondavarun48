@@ -58,7 +58,7 @@
 | Project | Tech Stack | Overview | Links |
 | :--- | :--- | :--- | :---: |
 | **Fraud Detection in Banking System** | `Python` `Flask` `Scikit-Learn` `XGBoost` `SQLite3` | Machine learning web platform that evaluates banking transactions in real time to classify and prevent financial fraud. | [Live Demo](https://fraud-detection-in-banking-system.onrender.com) \| [Source Code](https://github.com/deekondavarun48/fraud-detection-in-banking-system) |
-| **Criminal Identification & Tracking System** | `Django` `DeepFace` `OpenCV` `TensorFlow` `SQLite` | Computer vision surveillance pipeline for facial verification against criminal databases with multi-role access portals. | [Source Code](https://github.com/deekondavarun48/face-detection-criminal-identification-system) |
+| **Face Detection And Recognition For Criminal Identification System** | `Django` `DeepFace` `OpenCV` `TensorFlow` `SQLite` | Computer vision surveillance pipeline for facial verification against criminal databases with multi-role access portals. | [Source Code](https://github.com/deekondavarun48/face-detection-criminal-identification-system) |
 | **Personal Developer Portfolio** | `Three.js` `WebGL` `Lenis` `JavaScript` `HTML5/CSS3` | High-performance personal portfolio featuring real-time 3D graphics, inertia scrolling, and custom magnetic cursor interactions. | [Live Site](https://deekondavarun48.github.io/portfolio/) \| [Source Code](https://github.com/deekondavarun48/portfolio) |
 
 ---
